@@ -1,0 +1,30 @@
+# FastAPI and server
+fastapi>=0.109.0
+uvicorn>=0.27.0
+python-multipart>=0.0.9
+
+# Pydantic for data validation
+pydantic>=2.7.0
+pydantic[email]
+
+# Database - MongoDB
+motor>=3.3.0
+pymongo>=4.6.0
+
+# Authentication
+bcrypt>=4.0.1
+pyjwt>=2.8.0
+passlib>=1.7.4
+
+# HTTP client
+httpx>=0.26.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Async utilities
+aiofiles>=23.2.1
+anyio>=4.3.0
+
+# Google Gemini AI
+google-generativeai

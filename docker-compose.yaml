@@ -1,0 +1,13 @@
+version: '3.7'
+
+services:
+  backend-fastapi: 
+    build: 
+      context: ./backend-fastapi
+    ports: 
+      - "8000:8000"
+  user-frontend:
+    build: 
+      context: ./frontend-nextjs
+    ports:
+      - "3000:3000"
